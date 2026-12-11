@@ -13,9 +13,7 @@ I earned my B.A. in Computer Science from Boston University in 2024 and started 
 ## What I'm working on now
 
 - Graduate coursework in programming and systems and in statistics and data science
-- Salesforce Einstein AI and Agentforce, including custom Agentforce skills
 - Integrating Salesforce with SAP S/4HANA for enterprise manufacturing clients
-- A coding assessment platform I am building from scratch with my own Python questions
 - Offline Japanese study tools for vocabulary lookup, near-synonym comparison and grammar drills
 
 ## Skills
@@ -23,8 +21,8 @@ I earned my B.A. in Computer Science from Boston University in 2024 and started 
 | Area | Technologies |
 | --- | --- |
 | Languages | Python, TypeScript, JavaScript, SQL, Apex, Java |
-| Web | React, Next.js, Vite, Node.js, Express, FastAPI, Flask, GraphQL, SASS/SCSS |
-| Data and infrastructure | PostgreSQL, MongoDB, Redis, Supabase, Firebase, Azure SQL, Docker, Terraform, GitHub Actions |
+| Web | React, Next.js, Vite, Node.js, Express, FastAPI, SASS/SCSS |
+| Data and infrastructure | PostgreSQL, MongoDB, Redis, Supabase, Firebase, Docker, Terraform |
 | AI and ML | PyTorch, Whisper, GPT-4o evaluation pipelines, NLP, Word2Vec, K-Means |
 | Platforms | Salesforce (Certified Administrator), Azure Speech Services |
 
